@@ -1,0 +1,7 @@
+{
+  "/(routes)/collections/[slug]/page": "app/(routes)/collections/[slug]/page.js",
+  "/(routes)/paintings/[id]/page": "app/(routes)/paintings/[id]/page.js",
+  "/api/collections/route": "app/api/collections/route.js",
+  "/api/paintings/route": "app/api/paintings/route.js",
+  "/page": "app/page.js"
+}

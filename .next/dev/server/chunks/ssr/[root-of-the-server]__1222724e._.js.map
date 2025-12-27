@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///Users/legie/Documents/filmuni/01_project/webdev/project_webdev/code/gallery/gallery_01/app/page.tsx"],"sourcesContent":["const Page = () => {\n    return (\n        <div>Hello World!</div>\n    );\n}\n\nexport default Page;"],"names":[],"mappings":";;;;;;AAAA,MAAM,OAAO;IACT,qBACI,+YAAC;kBAAI;;;;;;AAEb;uCAEe"}}]
+}

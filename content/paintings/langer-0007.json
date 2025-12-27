@@ -1,0 +1,49 @@
+{
+    "_type": "artwork",
+    "_id": "langer-0007",
+    "image": {
+        "_type": "image",
+        "filename": "langer-0007.jpeg",
+        "path": "/paintings/langer-0007.jpeg"
+    },
+    "title": {
+        "de": "",
+        "en": ""
+    },
+    "year": null,
+    "collections": [
+        {
+            "_type": "reference",
+            "_ref": "collection.figures"
+        },
+        {
+            "_type": "reference",
+            "_ref": "collection.family"
+        },
+        {
+            "_type": "reference",
+            "_ref": "collection.goettingen"
+        }
+    ],
+    "style": [],
+    "dimensionsCm": {
+        "_type": "dimensions",
+        "h": null,
+        "w": null,
+        "d": null
+    },
+    "description": {
+        "de": "",
+        "en": ""
+    },
+    "keywords": {
+        "de": [],
+        "en": []
+    },
+    "accessibility": {
+        "alt": {
+            "de": "",
+            "en": ""
+        }
+    }
+}

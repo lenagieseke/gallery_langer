@@ -1,0 +1,45 @@
+{
+    "_type": "artwork",
+    "_id": "langer-0002",
+    "image": {
+        "_type": "image",
+        "filename": "langer-0002.jpeg",
+        "path": "/paintings/langer-0002.jpeg"
+    },
+    "title": {
+        "de": "",
+        "en": ""
+    },
+    "year": null,
+    "collections": [
+        {
+            "_type": "reference",
+            "_ref": "collection.landscapes"
+        },
+        {
+            "_type": "reference",
+            "_ref": "collection.goettingen"
+        }
+    ],
+    "style": [],
+    "dimensionsCm": {
+        "_type": "dimensions",
+        "h": null,
+        "w": null,
+        "d": null
+    },
+    "description": {
+        "de": "",
+        "en": ""
+    },
+    "keywords": {
+        "de": [],
+        "en": []
+    },
+    "accessibility": {
+        "alt": {
+            "de": "",
+            "en": ""
+        }
+    }
+}

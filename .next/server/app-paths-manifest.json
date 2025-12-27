@@ -1,0 +1,13 @@
+{
+  "/(routes)/about/page": "app/(routes)/about/page.js",
+  "/(routes)/collections/[slug]/page": "app/(routes)/collections/[slug]/page.js",
+  "/(routes)/collections/page": "app/(routes)/collections/page.js",
+  "/(routes)/impressum/page": "app/(routes)/impressum/page.js",
+  "/(routes)/paintings/[id]/page": "app/(routes)/paintings/[id]/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/collections/route": "app/api/collections/route.js",
+  "/api/paintings/route": "app/api/paintings/route.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js"
+}

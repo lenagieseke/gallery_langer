@@ -1,0 +1,21 @@
+{
+    "_type": "collection",
+    "_id": "collection.goettingen",
+    "slug": "goettingen",
+    "title": {
+        "de": "Göttingen",
+        "en": "Göttingen"
+    },
+    "description": {
+        "de": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nec placerat sem. Aliquam molestie quam vel elit imperdiet, ut feugiat est commodo.",
+        "en": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nec placerat sem. Aliquam molestie quam vel elit imperdiet, ut feugiat est commodo."
+    },
+    "order": 10,
+    "cover": {
+        "paintingId": "langer-0002"
+    },
+    "keywords": {
+        "de": [],
+        "en": []
+    }
+}

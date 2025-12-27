@@ -1,0 +1,13 @@
+{
+  "/(routes)/about/page": "/about",
+  "/(routes)/collections/[slug]/page": "/collections/[slug]",
+  "/(routes)/collections/page": "/collections",
+  "/(routes)/impressum/page": "/impressum",
+  "/(routes)/paintings/[id]/page": "/paintings/[id]",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/collections/route": "/api/collections",
+  "/api/paintings/route": "/api/paintings",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/"
+}

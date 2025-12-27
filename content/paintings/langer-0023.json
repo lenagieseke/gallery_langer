@@ -1,0 +1,41 @@
+{
+    "_type": "artwork",
+    "_id": "langer-0023",
+    "image": {
+        "_type": "image",
+        "filename": "langer-0023.jpeg",
+        "path": "/paintings/langer-0023.jpeg"
+    },
+    "title": {
+        "de": "",
+        "en": ""
+    },
+    "year": null,
+    "collections": [
+        {
+            "_type": "reference",
+            "_ref": "collection.industry"
+        }
+    ],
+    "style": [],
+    "dimensionsCm": {
+        "_type": "dimensions",
+        "h": null,
+        "w": null,
+        "d": null
+    },
+    "description": {
+        "de": "",
+        "en": ""
+    },
+    "keywords": {
+        "de": [],
+        "en": []
+    },
+    "accessibility": {
+        "alt": {
+            "de": "",
+            "en": ""
+        }
+    }
+}

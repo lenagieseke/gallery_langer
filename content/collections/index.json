@@ -1,0 +1,12 @@
+{
+    "_type": "collectionIndex",
+    "items": [
+        "collection.landscapes",
+        "collection.industry",
+        "collection.family",
+        "collection.figures",
+        "collection.goettingen",
+        "collection.industry_landscapes",
+        "collection.goettingen_landscapes",
+    ]
+}

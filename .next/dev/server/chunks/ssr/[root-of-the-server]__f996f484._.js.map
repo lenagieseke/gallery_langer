@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 22, "column": 0}, "map": {"version":3,"sources":["file:///Users/legie/Documents/filmuni/01_project/webdev/project_webdev/code/gallery/gallery_01/app/components/PageIntro.tsx"],"sourcesContent":["const PageIntro = ({ title, text }: { title: string; text: string }) => {\n  return (\n    <>\n      <h2>{title}</h2>\n      <div className=\"content-center\">\n        <p className=\"intro\">{text}</p>\n      </div>\n    </>\n  );\n};\n\nexport default PageIntro;"],"names":[],"mappings":";;;;;;AAAA,MAAM,YAAY,CAAC,EAAE,KAAK,EAAE,IAAI,EAAmC;IACjE,qBACE;;0BACE,+YAAC;0BAAI;;;;;;0BACL,+YAAC;gBAAI,WAAU;0BACb,cAAA,+YAAC;oBAAE,WAAU;8BAAS;;;;;;;;;;;;;AAI9B;uCAEe"}},
+    {"offset": {"line": 61, "column": 0}, "map": {"version":3,"sources":["file:///Users/legie/Documents/filmuni/01_project/webdev/project_webdev/code/gallery/gallery_01/app/%28routes%29/collections/page.tsx"],"sourcesContent":["import PageIntro from \"@/app/components/PageIntro\";\n\nconst Collections = () => {\n    return (\n    <>\n        <PageIntro \n            title='Sammlungen'\n            text='Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nec placerat sem. Aliquam molestie quam vel elit imperdiet, ut feugiat est commodo.'\n        />\n\n\n    </>\n    );\n}\n\nexport default Collections;"],"names":[],"mappings":";;;;;AAAA;;;AAEA,MAAM,cAAc;IAChB,qBACA;kBACI,cAAA,+YAAC,0IAAS;YACN,OAAM;YACN,MAAK;;;;;;;AAMjB;uCAEe"}}]
+}
